@@ -4,6 +4,8 @@ All notable changes will be documented here. The format is based on [Keep a Chan
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-16
+
 ### Added
 
 - Native Rust UI with dark/light themes, search, source filters, details, warnings, and virtualized rows.
@@ -16,3 +18,6 @@ All notable changes will be documented here. The format is based on [Keep a Chan
 - Strict receipt-provenance validation; machine-wide Registry/common-Startup recovery stays read-only across the elevation boundary.
 - Read-only provider smoke-test example and pinned Windows CI/release workflows.
 - Reproducible third-party license notices and self-contained portable release archives.
+
+[Unreleased]: https://github.com/CodyKoInABox/winstartupmanager/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/CodyKoInABox/winstartupmanager/releases/tag/v0.1.0
